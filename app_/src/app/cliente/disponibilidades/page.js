@@ -369,7 +369,6 @@ export default function DisponibilidadesClientePage() {
               Fechar detalhes
             </button>
           </div>
-          a
         </section>
       )}
     </main>
